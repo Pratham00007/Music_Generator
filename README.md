@@ -257,4 +257,3 @@ model = keras.models.load_model("bach_generation.keras")
 Deep Learning Project – Music Generation
 
 
-It will make your project look like a **research-level ML project**.
